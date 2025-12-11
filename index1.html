@@ -1,0 +1,62 @@
+<html>
+    <head>
+        <title>SECE STUDENT COLLAB</title>
+        <style>
+            #login
+            {
+                margin: 20px;
+                height:250px;
+                width:250px;
+                text-align:center;
+            }
+            #submit
+            {
+                background-color: aqua;
+            }
+        </style>
+    </head>
+    <body style="background-color: burlywood;">
+        <h1><b>SECE STUDENT COLLAB</b></h1>
+        <div id="login">
+            <form id="form">
+                NAME:<input type="text" id="name">
+                <br>
+                PASSWORD:<input type="password" id="pass">
+                <br>
+                TASK/UPDATE:<input type="text" id="task">
+                <br>
+                <button id="submit" onclick="return validate()"></button>
+            </form>
+        </div>
+        <script>
+            let a=document.getElementById("name").value;
+            let b=document.getElementById("pass").value;
+            let c=document.getElementById("task").value;
+            validate()
+            {
+                if(a==="")
+            {
+                alert("enter a username");
+                return false;
+            }
+            if(b==="")
+            {
+                alert("enter a password");
+                return false;
+            }
+            if(b.length<6)
+            {
+                alert("password must be 6 characters long");
+                return false;
+            }
+            if(c.length<10)
+            {
+                alert("message or task must be 10 characters long");
+                return false;
+            }
+            alert("your message is updated succesfully");
+            return true;
+            }
+        </script>
+    </body>
+</html>
